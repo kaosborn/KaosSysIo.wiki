@@ -9,9 +9,12 @@ The tree2.exe program requires .NET 4 or greater to be installed.
 
 #### Example 1
 ````
+T:\> tree2 /?
+````
+Output:
+````
 tree2 [drive:][path] [/F] [/A] [/W] [/SL] [/SN] [/n]
-````
-````
+
 /F   Display the names of the files in each folder. 
 /A   Use ASCII instead of extended characters.
 /W   Produce output suitable for a static HTML web page.
@@ -26,6 +29,7 @@ Features unique to tree2.exe are the /S, /W, and /n switches.
 ````
 T:\>tree2 T:\Unicode /A /F /2
 ````
+Output:
 ````
 T:\Unicode
 | Unicode charts.url
@@ -54,7 +58,6 @@ Active code page: 65001
 
 T:\>tree2 T:\Unicode /F /W > T:\SampleDir.html
 ````
-
 This will produce the following static web page with collapsible directories:
 
-![web page](https://github.com/kaosborn/kaosborn.github.io/tree/master/images)
+![web page image](//https://kaosborn.github.io/images/Unicode01.png)
