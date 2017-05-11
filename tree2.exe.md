@@ -60,4 +60,4 @@ T:\>tree2 T:\Unicode /F /W > T:\SampleDir.html
 ````
 This will produce the following static web page with collapsible directories:
 
-![web page image](//https://kaosborn.github.io/images/Unicode01.png)
+![web page image](https://kaosborn.github.io/images/Unicode01.png)
