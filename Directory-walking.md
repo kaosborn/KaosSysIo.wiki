@@ -81,8 +81,8 @@ public class DirTraverser : IEnumerable<string>
 #### Solution 5: Use the supplied `Kaos.SysIo.DirNode.Vector` class methods
 
 When an application's requirements exceed the capabilities of the above solutions, a more robust solution must be coded.
-Such an application is the tree.exe Windows console program which displays directory listings as a structured tree.
+Such an application is the `tree.exe` Windows console program which displays directory listings as a structured tree.
 Any directory walker that only returns directory names is inadequate for such a task of showing results as a structure.
-To support tree.exe, an iterator more advanced than solution 4 must be written.
+To support `tree.exe`, an iterator more advanced than solution 4 must be written.
 The `Kaos.SysInfo.DirNode.Vector` class provides the capabilities to easily produce the output of tree.exe.
 
