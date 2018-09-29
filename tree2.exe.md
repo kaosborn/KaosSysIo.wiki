@@ -1,11 +1,11 @@
-The Windows tree.exe console program displays directory listings as a tree structure.
-Included with the KaosSysIo project is the tree2.exe program.
-The tree2.exe program serves 2 purposes:
+The Windows `tree.exe` console program displays directory listings as a tree structure.
+Included with the KaosSysIo project is the `tree2.exe` program.
+The `tree2.exe` program serves 2 purposes:
 
-1. Demonstrate usage of the Kaos.SysIo.DirNode.Vector class iterators.
-1. Provide features not present in the Windows version of the program.
+1. Demonstrate usage of the `Kaos.SysIo.DirNode.Vector` class iterators.
+1. Provide features not present in the `tree.exe` Windows program.
 
-The tree2.exe program requires .NET 4 or greater to be installed.
+The `tree2.exe` program requires .NET 4.0 or greater.
 
 #### Example 1
 ````
@@ -15,14 +15,14 @@ Output:
 ````
 tree2 [drive:][path] [/F] [/A] [/W] [/SL] [/SN] [/n]
 
-/F   Display the names of the files in each folder. 
+/F   Display the names of the files in each folder.
 /A   Use ASCII instead of extended characters.
 /W   Produce output suitable for a static HTML web page.
-/SL  Sort lexically.
+/SL  Sort lexically (default).
 /SN  Sort naturally.
 /n   Indent by n where n is a number.
 ````
-Features unique to tree2.exe are the /S, /W, and /n switches.
+Features unique to `tree2.exe` are the `/SN`, `/W`, and `/n` switches.
 
 #### Example 2
 
@@ -34,7 +34,7 @@ Output:
 T:\Unicode
 | Unicode charts.url
 |
-+-T:\Unicode\Charts
++-Charts
 |   U0000 - Controls and Basic Latin.pdf
 |   U0080 - C1 Controls.pdf
 |   U0100 - Latin Extended - A.pdf
@@ -43,11 +43,11 @@ T:\Unicode
 |   U2C60 - Latin Extended - C.pdf
 |   UFFF0 - Specials.pdf
 |
-\-T:\Unicode\Data
+\-Data
   | UCD-150209.zip
   | UCD-160620.zip
   |
-  \-T:\Unicode\Data\extracts
+  \-extracts
       UnicodeData-160620.txt
 ````
 
@@ -58,6 +58,6 @@ Active code page: 65001
 
 T:\>tree2 T:\Unicode /F /W > T:\SampleDir.html
 ````
-This will produce the following static web page with collapsible directories:
+This will produce the following static web page with expandable/collapsible directories:
 
 ![web page image](https://kaosborn.github.io/images/Unicode01.png)
